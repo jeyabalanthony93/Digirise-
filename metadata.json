@@ -1,0 +1,8 @@
+{
+  "name": "DigiRise - 360° Digital Agency",
+  "description": "A world-class digital agency platform offering Web Development, UI/UX, Security, Cloud, and Marketing services with AI-driven strategies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
